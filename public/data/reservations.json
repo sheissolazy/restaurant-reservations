@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T18:59:36.020799+00:00",
-  "today": "2026-12-20",
+  "generatedAt": "2026-12-21T22:20:08.816192+00:00",
+  "today": "2026-12-21",
   "city": "Seattle",
   "items": [
     {
@@ -20,7 +20,7 @@
       "nextReleaseDate": "2027-01-23",
       "nextReleaseAt": "2027-01-23T11:00:00-08:00",
       "releaseLabel": "1/23 11:00 PT（估计） · 放下月",
-      "opensInDays": 34,
+      "opensInDays": 33,
       "rollingDaysAhead": null,
       "bookableThrough": null
     },
